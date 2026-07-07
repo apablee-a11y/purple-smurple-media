@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Purple Smurple Media — Where Stories Come to Life</title>
+<meta name="description" content="Purple Smurple Media is the publishing home of Bob Johnson, beginning with the crime thriller The Girl in the Yellow Sweater." />
+
+<!-- Open Graph -->
+<meta property="og:title" content="Purple Smurple Media — Where Stories Come to Life" />
+<meta property="og:description" content="The publishing home of Bob Johnson, beginning with The Girl in the Yellow Sweater." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="/assets/logo.png" />
+
+<link rel="icon" type="image/png" href="/assets/logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+
+<!-- ================================================================
+     ANALYTICS — see /js/analytics-config.js to add your real IDs.
+     Nothing fires until you fill those in. Safe to deploy as-is.
+     ================================================================ -->
+<script src="js/analytics-config.js"></script>
+<script src="js/analytics-loader.js"></script>
+</head>
+<body>
+
+<!-- LOADING SCREEN -->
+<div id="loader">
+  <img src="assets/logo.png" alt="" class="loader-logo" />
+  <div class="loader-bar"><span></span></div>
+  <p class="loader-text">Entering the story…</p>
+</div>
+
+<!-- NAV -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#top" class="brand">
+      <img src="assets/logo.png" alt="Purple Smurple Media" class="brand-mark" />
+      <span class="brand-name">Purple Smurple Media</span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#book">Books</a>
+      <a href="#author">Author</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <canvas id="particles"></canvas>
+  <div class="hero-vignette"></div>
+  <div class="hero-content">
+    <p class="eyebrow">Where Stories Come to Life</p>
+    <h1 class="hero-title">
+      Every Story Begins<br /><span class="accent">With One Click</span>
+    </h1>
+    <p class="hero-sub">
+      Immerse yourself in the world of Purple Smurple Media, where gripping
+      narratives and unforgettable characters await.
+    </p>
+    <div class="hero-actions">
+      <a href="#book" class="btn btn-gold">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        Explore Our Books
+      </a>
+      <a href="#author" class="btn btn-outline">Meet the Author</a>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+  </div>
+</section>
+
+<!-- BOOK SHOWCASE -->
+<section class="section book-section" id="book">
+  <div class="container two-col">
+    <div class="book-visual reveal">
+      <div class="book-3d">
+        <div class="book-cover">
+          <span class="book-cover-eyebrow">Purple Smurple Media</span>
+          <span class="book-cover-title">The Girl in the<br />Yellow Sweater</span>
+          <span class="book-cover-author">Bob Johnson</span>
+        </div>
+        <div class="book-spine"></div>
+        <div class="book-shadow"></div>
+      </div>
+    </div>
+    <div class="book-info reveal">
+      <p class="eyebrow">Featured Release</p>
+      <h2 class="section-title">The Girl in the<br /><span class="accent">Yellow Sweater</span></h2>
+      <p class="book-desc">
+        Detective Marcus Rivera reopens a decade-old cold case that hits close to home.
+        When nineteen-year-old Sarah Chen is found murdered in Balboa Park, Rivera
+        discovers a chilling web of human trafficking, corruption, and powerful figures
+        determined to keep their secrets buried.
+      </p>
+      <p class="book-desc">
+        As Rivera delves deeper into Sarah's meticulously documented investigation, he
+        uncovers a sophisticated network run by wealthy elites. With threats mounting and
+        witnesses disappearing, the race against time intensifies in this gripping crime
+        thriller that explores justice, corruption, and the power of one person's courage.
+      </p>
+      <div class="book-actions">
+        <a href="https://www.amazon.com" target="_blank" rel="noopener" class="btn btn-gold" data-track="buy_now_click">
+          Buy on Amazon
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
+        </a>
+        <a href="assets/sample-chapter.pdf" download class="btn btn-outline" data-track="read_sample_click">
+          Read Sample
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15V3"/><path d="m7 10 5 5 5-5"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/></svg>
+        </a>
+      </div>
+      <div class="book-stats">
+        <div><span>94,979</span><small>Words</small></div>
+        <div><span>15</span><small>Chapters</small></div>
+        <div><span>2026</span><small>Published</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- READER REVIEWS CAROUSEL (NEW) -->
+<section class="section reviews-section" id="reviews">
+  <div class="container">
+    <p class="eyebrow center">Early Reader Reactions</p>
+    <h2 class="section-title center">Reader <span class="accent">Reviews</span></h2>
+    <div class="review-carousel reveal" id="reviewCarousel">
+      <button class="review-arrow left" id="reviewPrev" aria-label="Previous review">‹</button>
+      <div class="review-track-wrap">
+        <div class="review-track" id="reviewTrack">
+          <!-- Placeholder review slots — replace data-review attributes with real reader quotes as they come in -->
+          <article class="review-card" data-review="1">
+            <div class="stars">★★★★★</div>
+            <p class="review-quote">Your first reader review goes here. Swap this placeholder for a real quote once readers start sharing feedback.</p>
+            <p class="review-name">— Reader name, Verified Purchase</p>
+          </article>
+          <article class="review-card" data-review="2">
+            <div class="stars">★★★★★</div>
+            <p class="review-quote">A second placeholder slot, ready for another reader's reaction to the twist in Chapter 9.</p>
+            <p class="review-name">— Reader name, Verified Purchase</p>
+          </article>
+          <article class="review-card" data-review="3">
+            <div class="stars">★★★★★</div>
+            <p class="review-quote">A third placeholder — great spot for a quote pulled from Amazon or Goodreads once they arrive.</p>
+            <p class="review-name">— Reader name, Verified Purchase</p>
+          </article>
+        </div>
+      </div>
+      <button class="review-arrow right" id="reviewNext" aria-label="Next review">›</button>
+    </div>
+    <div class="review-dots" id="reviewDots"></div>
+    <p class="review-note">Reviews above are placeholders — swap them for real reader quotes in <code>index.html</code> as they come in.</p>
+  </div>
+</section>
+
+<!-- AUTHOR -->
+<section class="section author-section" id="author">
+  <div class="container two-col reverse">
+    <div class="author-photo reveal">
+      <div class="photo-frame"></div>
+    </div>
+    <div class="author-info reveal">
+      <p class="eyebrow">The Mind Behind the Stories</p>
+      <h2 class="section-title">Meet <span class="accent">Bob Johnson</span></h2>
+      <p class="book-desc">
+        Bob Johnson is an author dedicated to crafting narratives that delve into the
+        darkest corners of crime and the relentless pursuit of justice. His debut novel,
+        <em>The Girl in the Yellow Sweater</em>, showcases his ability to weave complex
+        characters with gripping suspense.
+      </p>
+      <p class="book-desc">
+        Drawing inspiration from real-world cases and the emotional weight they carry,
+        Bob's writing explores themes of corruption, redemption, and the courage it
+        takes to stand against powerful forces. Through Purple Smurple Media, he aims
+        to build a library of stories that challenge, engage, and ultimately inspire readers.
+      </p>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M6 21v-2a6 6 0 0 1 12 0v2"/></svg>
+          </div>
+          <div>
+            <h4>Early Years</h4>
+            <p>Bob Johnson developed a passion for storytelling, drawn to narratives that explore the complexities of human nature and justice.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m18 2 4 4-14 14H4v-4z"/></svg>
+          </div>
+          <div>
+            <h4>Writing Journey</h4>
+            <p>Years of dedication to the craft, researching crime psychology, law enforcement procedures, and the emotional toll of cold cases.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>
+          </div>
+          <div>
+            <h4>2026</h4>
+            <p>Published "The Girl in the Yellow Sweater," establishing Purple Smurple Media as a platform for gripping, thought-provoking crime thrillers.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPANY -->
+<section class="section company-section">
+  <div class="container">
+    <p class="eyebrow center">About Us</p>
+    <h2 class="section-title center">Purple Smurple <span class="accent">Media</span></h2>
+    <p class="section-sub center">
+      More than a publishing company—we're building an immersive ecosystem where
+      stories transcend the page and become unforgettable experiences.
+    </p>
+    <div class="company-grid">
+      <div class="company-card reveal">
+        <div class="card-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </div>
+        <h3>Publishing Company</h3>
+        <p>A modern publishing house dedicated to bringing compelling stories to readers worldwide.</p>
+      </div>
+      <div class="company-card reveal">
+        <div class="card-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M7 4v16M17 4v16M2 9h5M2 15h5M17 9h5M17 15h5"/></svg>
+        </div>
+        <h3>Future Media Projects</h3>
+        <p>Expanding our narratives beyond the page, exploring opportunities in film and visual storytelling.</p>
+      </div>
+      <div class="company-card reveal">
+        <div class="card-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7h-3V5a3 3 0 0 0-3-3h-4a3 3 0 0 0-3 3v2H4a1 1 0 0 0-1 1v11a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8a1 1 0 0 0-1-1zM9 5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2H9z"/></svg>
+        </div>
+        <h3>Bookaholic Ventures</h3>
+        <p>Building innovative platforms and applications that connect readers with the stories they love.</p>
+      </div>
+      <div class="company-card reveal">
+        <div class="card-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3-1.9 4.5L5 8.6l3.6 3.5-.9 5L12 14.8l4.3 2.3-.9-5L19 8.6l-5.1-1.1z"/></svg>
+        </div>
+        <h3>Growing Library</h3>
+        <p>An expanding collection of gripping crime thrillers, mysteries, and thought-provoking narratives.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FUTURE LIBRARY -->
+<section class="section library-section">
+  <div class="container">
+    <p class="eyebrow center">Virtual Bookshelf</p>
+    <h2 class="section-title center">Future <span class="accent">Library</span></h2>
+    <p class="section-sub center">
+      The journey has just begun. Discover our growing collection of stories that
+      challenge, captivate, and inspire.
+    </p>
+    <div class="shelf">
+      <div class="shelf-book available reveal">
+        <div class="shelf-cover">
+          <span class="shelf-cover-title">The Girl in the<br />Yellow Sweater</span>
+        </div>
+        <h4>The Girl in the Yellow Sweater</h4>
+        <span class="tag tag-gold">Available Now</span>
+      </div>
+      <div class="shelf-book reveal">
+        <div class="shelf-cover placeholder">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </div>
+        <h4>Untitled</h4>
+        <span class="tag">In Development</span>
+      </div>
+      <div class="shelf-book reveal">
+        <div class="shelf-cover placeholder">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </div>
+        <h4>Untitled</h4>
+        <span class="tag">In Development</span>
+      </div>
+      <div class="shelf-book reveal">
+        <div class="shelf-cover placeholder">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </div>
+        <h4>Untitled</h4>
+        <span class="tag">In Development</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRE-ORDER NEXT BOOK (NEW) -->
+<section class="section preorder-section">
+  <div class="container preorder-inner reveal">
+    <p class="eyebrow center">Coming Next From Bob Johnson</p>
+    <h2 class="section-title center">Reserve Your <span class="accent">Next Read</span></h2>
+    <p class="section-sub center">
+      Book two is in development. Leave your email and be the first to pre-order the
+      moment it's announced — no commitment, no charge today.
+    </p>
+    <form class="inline-form" id="preorderForm" data-form="preorder">
+      <input type="email" name="email" placeholder="Enter your email" required />
+      <button type="submit" class="btn btn-gold">Notify Me First</button>
+    </form>
+    <p class="form-status" id="preorderStatus" role="status"></p>
+  </div>
+</section>
+
+<!-- FUTURE MEDIA PROJECTS -->
+<section class="section media-section">
+  <div class="container">
+    <p class="eyebrow center">Beyond the Page</p>
+    <h2 class="section-title center">Future Media <span class="accent">Projects</span></h2>
+    <p class="section-sub center">
+      Our stories are destined for more than just the page. We're exploring opportunities
+      to bring these narratives to life through film and other media.
+    </p>
+    <div class="media-panel reveal">
+      <div class="media-icons">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M7 4v16M17 4v16M2 9h5M2 15h5M17 9h5M17 15h5"/></svg>
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16v12l-4-3H4z"/></svg>
+      </div>
+      <h3>Coming to Screen</h3>
+      <p>
+        As Purple Smurple Media grows, we're actively exploring partnerships to adapt
+        our stories for visual media. Stay tuned for exciting announcements about film
+        rights, adaptations, and collaborations.
+      </p>
+      <span class="tag tag-outline">In Development</span>
+    </div>
+  </div>
+</section>
+
+<!-- READER COMMUNITY -->
+<section class="section community-section">
+  <div class="container">
+    <p class="eyebrow center">Join Our Community</p>
+    <h2 class="section-title center">Reader <span class="accent">Community</span></h2>
+    <p class="section-sub center">
+      Connect with fellow readers, get exclusive updates, and be part of the Purple
+      Smurple Media journey.
+    </p>
+    <div class="community-grid">
+      <div class="community-card reveal">
+        <div class="card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v14H8l-4 4z"/></svg></div>
+        <h3>Newsletter</h3>
+        <p>Be the first to know about new releases, exclusive content, and behind-the-scenes insights.</p>
+      </div>
+      <div class="community-card reveal">
+        <div class="card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+        <h3>Upcoming Releases</h3>
+        <p>Stay updated on our publishing schedule and upcoming titles from Purple Smurple Media.</p>
+      </div>
+      <div class="community-card reveal">
+        <div class="card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12v9H4v-9M2 7h20v5H2z"/><path d="M12 22V7M12 7C10 3 5 4 5 7s4 3 7 0M12 7c2-4 7-3 7 0s-4 3-7 0"/></svg></div>
+        <h3>Exclusive Content</h3>
+        <p>Access special chapters, character backstories, and author commentary available only to our community.</p>
+      </div>
+    </div>
+    <div class="newsletter-box reveal">
+      <div class="card-icon big"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7 10-7"/></svg></div>
+      <h3>Subscribe to Our Newsletter</h3>
+      <p>Get the latest updates, exclusive content, and special offers delivered to your inbox.</p>
+      <form class="inline-form" id="newsletterForm" data-form="newsletter">
+        <input type="email" name="email" placeholder="Enter your email" required />
+        <button type="submit" class="btn btn-gold">Subscribe</button>
+      </form>
+      <p class="form-status" id="newsletterStatus" role="status"></p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+  <div class="container">
+    <p class="eyebrow center">Get in Touch</p>
+    <h2 class="section-title center">Contact <span class="accent">Us</span></h2>
+    <p class="section-sub center">
+      Have questions about our books, media projects, or want to connect with Bob
+      Johnson? We'd love to hear from you.
+    </p>
+    <form class="contact-form reveal" id="contactForm" data-form="contact">
+      <label>Name<input type="text" name="name" placeholder="Your name" required /></label>
+      <label>Email<input type="email" name="email" placeholder="your.email@example.com" required /></label>
+      <label>Message<textarea name="message" rows="5" placeholder="Tell us what's on your mind…" required></textarea></label>
+      <button type="submit" class="btn btn-gold full">Send Message</button>
+      <p class="form-status" id="contactStatus" role="status"></p>
+      <div class="contact-divider"></div>
+      <p class="contact-note">Business Inquiries</p>
+      <a href="mailto:beachside11@cox.net" class="contact-email">beachside11@cox.net</a>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="brand">
+      <img src="assets/logo.png" alt="Purple Smurple Media" class="brand-mark small" />
+      <span class="brand-name">Purple Smurple Media</span>
+    </div>
+    <p>© <span id="year"></span> Purple Smurple Media. All rights reserved.</p>
+    <p class="made-with">Made with <span class="heart">♥</span> for readers</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
